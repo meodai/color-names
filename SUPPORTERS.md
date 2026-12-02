@@ -139,3 +139,4 @@ Everyone who adopted a color on [names.color.pizza](https://names.color.pizza/ad
 133. <img src="https://media.color.pizza/avatars/golden-honey-suckle?v=mvqzeux9" width="20" height="20" alt="" /> Stéphanie Walter: [Golden Honey Suckle](https://names.color.pizza/color/golden-honey-suckle/)
 134. Nic: [Glow in the Dark](https://names.color.pizza/color/glow-in-the-dark/)
 135. Joshua Stübner: [New York Sunset](https://names.color.pizza/color/new-york-sunset/)
+136. Beets: [Bay Brown](https://names.color.pizza/color/bay-brown/)
