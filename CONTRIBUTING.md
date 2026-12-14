@@ -41,6 +41,8 @@ an existing entry.
 ethnic and racial assumptions.
 - **Protected Brands:** No protected brand names (e.g., `Coca Cola Red`,
 `Facebook Blue`).
+- **No Self-Promotion:** No names of yourself, kids, spouse, your friends,
+team, server, channel, game or project ("I was here" entries).
 - **No Enumerations:** No numbered or simple sequence names (e.g., `Grey 1`,
 `Blue 2`).
 - **No AI Generation:** Do not use LLM / AI to generate color names.
