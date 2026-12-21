@@ -141,3 +141,4 @@ Everyone who adopted a color on [names.color.pizza](https://names.color.pizza/ad
 135. Nic: [Glow in the Dark](https://names.color.pizza/color/glow-in-the-dark/)
 136. Joshua Stübner: [New York Sunset](https://names.color.pizza/color/new-york-sunset/)
 137. Beets: [Bay Brown](https://names.color.pizza/color/bay-brown/)
+138. Katlin B. Roberts: [Sky Dancer](https://names.color.pizza/color/sky-dancer/)
