@@ -143,3 +143,5 @@ Everyone who adopted a color on [names.color.pizza](https://names.color.pizza/ad
 137. Joshua Stübner: [New York Sunset](https://names.color.pizza/color/new-york-sunset/)
 138. Beets: [Bay Brown](https://names.color.pizza/color/bay-brown/)
 139. Beet: [Beet Red](https://names.color.pizza/color/beet-red/)
+140. Kinsey B. Standingdeer: [Go to Hell Black](https://names.color.pizza/color/go-to-hell-black/)
+141. Kinsey B Standingdeer: [Brutal Pink](https://names.color.pizza/color/brutal-pink/)
